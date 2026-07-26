@@ -1,0 +1,11 @@
+# runtime
+pillow
+
+# asset pipeline (only needed to regenerate sprites)
+rembg
+onnxruntime
+scipy
+numpy
+
+# packaging
+pyinstaller
